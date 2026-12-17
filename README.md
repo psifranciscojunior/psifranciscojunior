@@ -55,7 +55,7 @@ Date:   2025 — 2026
 commit a1f3c88
 Date:   2022 — 2024
     init: psicologia escolar
-    acompanhamento socioemocional em escolas bilíngue e pública
+    acompanhamento socioemocional em escolas bilíngues e públicas
 
 formação: Bacharel em Psicologia (2026) · MBA IA & People Analytics (2026–2027, em curso)
 ```
